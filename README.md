@@ -111,7 +111,7 @@ Research directions include:
 * severity prediction
 * interpretable battery-risk modeling
 
-➡️ [Thermal-Runaway-Prediction](https://github.com/walidmchara/Thermal-Runaway-Prediction)
+➡️ Private repository (unpublished work, available on request).
 
 ---
 
@@ -293,7 +293,26 @@ Selected publication venues include:
 * **Cleaner Engineering and Technology**
 * **Journal of Sensor and Actuator Networks**
 
-Detailed publication information will be progressively linked to the corresponding reproducible GitHub projects.
+Full list: [Google Scholar](https://scholar.google.com/citations?user=qLkSLIgAAAAJ&hl=en). Each paper below links to its DOI and its reproducible code repository.
+
+| Paper (venue, year) | DOI | Code |
+| --- | --- | --- |
+| Wavelet-Enhanced High-Dimensional Mapping for Efficient Long-Term Forecasting of Engineering Time-Series Data (*Engineering Applications of AI*, 2026) | [10.1016/j.engappai.2026.116032](https://doi.org/10.1016/j.engappai.2026.116032) | Private (available on request) |
+| WOA-Optimized FCM–CNN–WNN–Transformer for Solar EV Energy Management (*Measurement*, 2026) | [10.1016/j.measurement.2026.121970](https://doi.org/10.1016/j.measurement.2026.121970) | [Measurement-WOA-FCM-CNN-WNN-Transformer](https://github.com/walidmchara/Measurement-WOA-FCM-CNN-WNN-Transformer) |
+| Cybernetic Deep Learning and Fuzzy Clustering for Dynamic Solar Irradiance Forecasting (*Cybernetics and Systems*, 2026) | [10.1080/01969722.2026.2673537](https://doi.org/10.1080/01969722.2026.2673537) | [Cybernetics-Fuzzy-Wavelet-DL](https://github.com/walidmchara/Cybernetics-Fuzzy-Wavelet-DL) |
+| WOA-FCM-CNN-WNN-Informer for PV Power Forecasting in Electric Mobility (*Intelligent Systems with Applications*, 2026) | [10.1016/j.iswa.2026.200630](https://doi.org/10.1016/j.iswa.2026.200630) | [ISWA-WOA-FCM-CNN-WNN-Informer](https://github.com/walidmchara/ISWA-WOA-FCM-CNN-WNN-Informer) |
+| Wavelet–Transformer–XGBoost Optimized by Chaotic Billiards for Irradiance Forecasting (*J. Sensor and Actuator Networks*, 2026) | [10.3390/jsan15010012](https://doi.org/10.3390/jsan15010012) | [JSAN-Wavelet-Transformer-XGBoost-CBO](https://github.com/walidmchara/JSAN-Wavelet-Transformer-XGBoost-CBO) |
+| Wavelet Transformer LightGBM Optimized by Optuna–TPE for Irradiance Forecasting (*Results in Engineering*, 2026) | [10.1016/j.rineng.2026.109678](https://doi.org/10.1016/j.rineng.2026.109678) | [RINENG-Wavelet-Transformer-LightGBM-TPE](https://github.com/walidmchara/RINENG-Wavelet-Transformer-LightGBM-TPE) |
+| Wavelet–Transformer–XGBoost for Lithium-Ion Battery RUL Prediction (*Clean Energy*, 2026) | [10.1093/ce/zkag004](https://doi.org/10.1093/ce/zkag004) | [Hybrid-wavelet-transformer-XGBoost…RUL-prediction](https://github.com/walidmchara/Hybrid-wavelet-transformer-XGBoost-framework-for-accurate-lithium-ion-battery-RUL-prediction) |
+| Hybrid Deep Learning Framework for Global Irradiance Prediction Using FCM, CNN-WNN and Informer (*Cleaner Engineering and Technology*, 2025) | [10.1016/j.clet.2025.101061](https://doi.org/10.1016/j.clet.2025.101061) | [CLET-FCM-CNN-WNN-Informer](https://github.com/walidmchara/CLET-FCM-CNN-WNN-Informer) |
+| Intelligent Health State Diagnosis of Li-Ion Batteries Using Wavelet-Enhanced Hybrid Deep Learning with Attention (*Clean Energy*, 2025) | [10.1093/ce/zkaf019](https://doi.org/10.1093/ce/zkaf019) | [CleanEnergy-Wavelet-Hybrid-SOH](https://github.com/walidmchara/CleanEnergy-Wavelet-Hybrid-SOH) |
+| Global Irradiance Prediction Using CNN, WNN and Masked Multi-Head Attention (*IEEE Access*, 2025) | [10.1109/ACCESS.2025.3539463](https://doi.org/10.1109/ACCESS.2025.3539463) | [Solar-Irradiance-Forecasting-with-CNN-WNN-MMHA](https://github.com/walidmchara/Solar-Irradiance-Forecasting-with-CNN-WNN-MMHA) |
+| Advanced Health State Diagnosis of Li-Ion Batteries Based on CNN–WNN–WBiLSTM with Attention (*Automatika*, 2025) | n/a | [CNN-WNN-WBiLSTM-Battery-SOH](https://github.com/walidmchara/CNN-WNN-WBiLSTM-Battery-SOH) |
+| Smart Health State Diagnosis of Li-Ion Batteries, AM-CNN-WBiLSTM (*IEEE AIIT*, 2025) | [10.1109/AIIT63112.2025.11082918](https://doi.org/10.1109/AIIT63112.2025.11082918) | [AIIT2025-AM-CNN-WBiLSTM-Battery-SOH](https://github.com/walidmchara/AIIT2025-AM-CNN-WBiLSTM-Battery-SOH) |
+| FCM-CNN-Wavelet BiLSTM with Attention for Irradiance Forecasting (*IEEE AIIT*, 2025) | [10.1109/AIIT63112.2025.11082921](https://doi.org/10.1109/AIIT63112.2025.11082921) | [AIIT2025-FCM-CNN-WBiLSTM-Attention-Irradiance](https://github.com/walidmchara/AIIT2025-FCM-CNN-WBiLSTM-Attention-Irradiance) |
+| CNN and Masked Multi-Head Attention for PV Power Prediction (*IEEE AIIT*, 2025) | [10.1109/AIIT63112.2025.11082930](https://doi.org/10.1109/AIIT63112.2025.11082930) | [AIIT2024-CNN-MMHA-PV-Power-Forecasting](https://github.com/walidmchara/AIIT2024-CNN-MMHA-PV-Power-Forecasting) |
+| Improved Li-Ion Battery Health Diagnosis with Wavelet Transform and Attention (*IEEE/ACS AICCSA*, 2024) | [10.1109/AICCSA63423.2024.10912566](https://doi.org/10.1109/AICCSA63423.2024.10912566) | [AICCSA2024-Wavelet-CNN-LSTM-Attention-SOH](https://github.com/walidmchara/AICCSA2024-Wavelet-CNN-LSTM-Attention-SOH) |
+| Hybrid Deep Learning with Attention for Li-Ion Battery Health Diagnosis (*IEEE ICCAD*, 2024) | n/a | [Attention-Enhanced CNN-BiLSTM](https://github.com/walidmchara/Attention-Enhanced-CNN-BiLSTM-Framework-for-Lithium-Ion-Battery-State-of-Health-Prediction) |
 
 ---
 
@@ -353,7 +372,9 @@ I am interested in research collaborations and opportunities related to:
 
 **GitHub:** [github.com/walidmchara](https://github.com/walidmchara)
 
-Additional academic profiles, publications, ORCID, Google Scholar, LinkedIn, and institutional information can be added here.
+**Google Scholar:** [Walid Mchara](https://scholar.google.com/citations?user=qLkSLIgAAAAJ&hl=en)
+
+**Affiliation:** ENIT (National School of Engineering of Tunis) · ISTIC (University of Carthage)
 
 ---
 
@@ -367,7 +388,7 @@ Additional academic profiles, publications, ORCID, Google Scholar, LinkedIn, and
 | Battery State of Health | [CNN-WNN-WBiLSTM Battery SOH](https://github.com/walidmchara/CNN-WNN-WBiLSTM-Battery-SOH) |
 | Battery State of Health | [Attention-Enhanced CNN-BiLSTM](https://github.com/walidmchara/Attention-Enhanced-CNN-BiLSTM-Framework-for-Lithium-Ion-Battery-State-of-Health-Prediction) |
 | Solar Forecasting | [Solar-Irradiance-Forecasting-with-CNN-WNN-MMHA](https://github.com/walidmchara/Solar-Irradiance-Forecasting-with-CNN-WNN-MMHA) |
-| Battery Safety | [Thermal-Runaway-Prediction](https://github.com/walidmchara/Thermal-Runaway-Prediction) |
+| Battery Safety | Thermal-Runaway-Prediction (private, unpublished) |
 | Transformer Research | [Time-Series-Transformer-Lab](https://github.com/walidmchara/Time-Series-Transformer-Lab) |
 | Historical PV Forecasting | [One-Hour-Ahead PV Forecasting](https://github.com/walidmchara/One-Hour-ahead-photovoltaic-power-production-forecasting-methodology-based-on-machine-learning) |
 
