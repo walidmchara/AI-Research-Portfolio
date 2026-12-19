@@ -374,6 +374,8 @@ I am interested in research collaborations and opportunities related to:
 
 **Google Scholar:** [Walid Mchara](https://scholar.google.com/citations?user=qLkSLIgAAAAJ&hl=en)
 
+**LinkedIn:** [Walid Mchara](https://www.linkedin.com/in/walid-mchara-191a4330/)
+
 **Affiliation:** ENIT (National School of Engineering of Tunis) · ISTIC (University of Carthage)
 
 ---
